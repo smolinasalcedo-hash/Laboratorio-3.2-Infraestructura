@@ -256,6 +256,9 @@ Abre http://localhost:5000, utiliza el acceso simulado y registra:
 
 Pulsa **Guardar empresa**.
 
+<img width="1787" height="917" alt="image" src="https://github.com/user-attachments/assets/71c68673-68eb-4b0d-b8f4-3c01cd56b4f0" />
+
+
 ### Paso 4.4. Registrar un material
 
 En Materiales registra:
@@ -269,6 +272,9 @@ En Materiales registra:
 | Ubicación | Bodega principal |
 
 Pulsa **Guardar publicación**.
+
+<img width="1522" height="787" alt="image" src="https://github.com/user-attachments/assets/65a8f60c-cbc7-4cc1-a163-31c61309d219" />
+
 
 ### Paso 4.5. Verificar la información en Oracle
 
