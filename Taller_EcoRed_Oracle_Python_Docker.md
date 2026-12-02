@@ -285,6 +285,9 @@ SELECT * FROM empresas;
 SELECT * FROM materiales;
 ```
 
+<img width="1510" height="344" alt="image" src="https://github.com/user-attachments/assets/5510a494-a32e-44cb-a3ec-a0d7dd82d6d7" />
+
+
 Comprueba la relación entre ambas tablas:
 
 ```sql
@@ -292,6 +295,9 @@ SELECT e.nombre, m.tipo_material, m.cantidad, m.unidad
 FROM empresas e
 JOIN materiales m ON e.id_empresa = m.id_empresa;
 ```
+
+v<img width="1501" height="846" alt="image" src="https://github.com/user-attachments/assets/8d2b1841-85de-4282-a74d-40feaa54fecc" />
+
 
 Detén el backend con `Ctrl+C`.
 
@@ -313,6 +319,8 @@ CMD ["python", "app.py"]
 ```
 
 `FROM` selecciona Python, `WORKDIR` establece la carpeta de trabajo, `COPY` copia archivos, `RUN` instala dependencias, `EXPOSE` documenta el puerto y `CMD` inicia el backend.
+<img width="1373" height="332" alt="image" src="https://github.com/user-attachments/assets/3d0b9f84-4675-4b8a-abd5-bbc9dffb5d9e" />
+
 
 ### Paso 5.2. Construir la imagen
 
@@ -325,6 +333,9 @@ docker images
 
 En **Images** comprueba que aparezca `ecored-oracle:v1`.
 
+<img width="1000" height="815" alt="image" src="https://github.com/user-attachments/assets/14dfc084-0464-4aa7-b94e-3e19c3817f65" />
+
+
 ### Paso 5.3. Ejecutar el contenedor
 
 ```powershell
@@ -333,9 +344,19 @@ docker run -d --name ecored-container -p 127.0.0.1:8080:5000 --env-file .env eco
 
 `-p` conecta el puerto 8080 local con el 5000 del contenedor. `--env-file` proporciona las variables de conexión sin incorporarlas a la imagen. En Docker Desktop selecciona **Containers** y comprueba el estado del contenedor.
 
+<img width="1172" height="279" alt="image" src="https://github.com/user-attachments/assets/a94c5f7b-63bb-4d97-91be-7a23b3769d7a" />
+
+
 ### Paso 5.4. Probar la aplicación
 
 Abre http://localhost:8080. Ingresa con el acceso simulado, comprueba los registros existentes y registra otra empresa y otro material. Verifica los nuevos datos en Oracle con las consultas del paso 4.5.
+
+(SÍ SE GUARDA EL DATO DE EMPRESAS)
+<img width="1894" height="887" alt="image" src="https://github.com/user-attachments/assets/2a94502d-a797-4617-87d1-135ef33d1a79" />
+
+(SÍ SE GUARDA EL DATO DE MATERIALES)
+<img width="1849" height="798" alt="image" src="https://github.com/user-attachments/assets/a640eeb5-f38c-447f-9f89-31c503393b35" />
+
 
 ### Paso 5.5. Comprobar la persistencia de los datos
 
