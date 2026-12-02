@@ -171,7 +171,7 @@ code .
 ```
 
 ### Paso 2.2. Identificar los archivos
-<img width="256" height="202" alt="image" src="https://github.com/user-attachments/assets/3db7c51f-c989-4185-ae12-efb02b202c80" />
+
 
 
 
@@ -189,6 +189,9 @@ ecored-oracle/
 ```
 
 `frontend/` contiene la interfaz; `app.py` contiene el backend; `requirements.txt` contiene las dependencias. No se requiere programar el frontend ni el backend.
+
+<img width="1422" height="889" alt="image" src="https://github.com/user-attachments/assets/6a686f0d-e960-4d7b-898f-9b0761839dec" />
+
 
 ## Fase 3. Configurar la conexión a Oracle
 
@@ -211,6 +214,8 @@ DB_DSN=REEMPLAZAR_CON_CADENA_TLS
 ```
 
 Pega el descriptor TLS completo en una sola línea y sin comillas externas. Usa la contraseña del usuario ECORED, no la de ADMIN. No publiques `.env` ni lo muestres en el video.
+<img width="1284" height="593" alt="image" src="https://github.com/user-attachments/assets/e1dc57e8-e96f-4e55-9097-7559fcfaecc1" />
+
 
 ## Fase 4. Ejecutar y probar desde VS Code
 
