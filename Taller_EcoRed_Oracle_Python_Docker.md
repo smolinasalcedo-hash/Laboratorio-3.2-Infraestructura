@@ -367,6 +367,16 @@ docker start ecored-container
 
 Vuelve a abrir http://localhost:8080 y comprueba que los registros continúan disponibles.
 
+INCLUSO DETENIENDO Y VOLVIENDO A INICIAR EL CONTENEDOR, LOS DATOS SIGUEN DISPONIBLES
+
+<img width="723" height="72" alt="image" src="https://github.com/user-attachments/assets/27db223c-4e7d-4b0f-bc21-1517ffa8ae61" />
+
+<img width="1671" height="626" alt="image" src="https://github.com/user-attachments/assets/3f112ad3-ab5a-4b8a-9fb2-65e2cdb66a15" />
+
+<img width="1605" height="660" alt="image" src="https://github.com/user-attachments/assets/ca9c2173-6039-4c40-a3b7-ee1492d26489" />
+
+
+
 ## Reto y entregable
 
 Graba un video de máximo cinco minutos mostrando las tablas, la prueba desde VS Code, el Dockerfile, la imagen y el contenedor en Docker Desktop, y el registro de una nueva empresa y un material con su verificación en Oracle. Explica por qué los registros permanecen al reiniciar el contenedor y cómo se relacionan las tablas. No muestres credenciales.
