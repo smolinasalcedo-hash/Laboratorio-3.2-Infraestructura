@@ -47,6 +47,9 @@ Frontend base: [EcoRed estática](https://github.com/adanbeltran/ecored-estatica
 
 Si Always Free no está disponible en la región principal de la cuenta, utiliza una instancia proporcionada por el docente. No contrates recursos de pago sin autorización.
 
+<img width="1684" height="837" alt="image" src="https://github.com/user-attachments/assets/b6057772-789b-47c7-b55b-c179ca0270c7" />
+
+
 ### Paso 1.2. Configurar el acceso a la base de datos
 
 Durante la creación, o posteriormente desde **Network / Edit** o **More actions / Update network access**:
@@ -55,9 +58,7 @@ Durante la creación, o posteriormente desde **Network / Edit** o **More actions
 2. Desactiva **Require mutual TLS (mTLS) authentication**, o habilita TLS sin wallet.
 4. Crea la instancia o guarda los cambios. Cuando el estado sea **Available**, verifica que el acceso por TLS esté habilitado y que la lista de acceso esté activa.
 
-> 🎥 **Video de apoyo:** Creación Oracle Autonomous Database.
->
-> [Ver video del procedimiento (5 minutos)](https://www.loom.com/share/aa692b26fb5541aa9f5384c66d478923)
+<img width="814" height="230" alt="image" src="https://github.com/user-attachments/assets/48b65948-beda-49b8-9e11-9944c01094bc" />
 
 
 ### Paso 1.3. Crear el usuario de la aplicación
@@ -72,13 +73,13 @@ ALTER USER ecored QUOTA 20M ON DATA;
 
 ADMIN se utiliza solamente para preparar el usuario y sus permisos. ECORED será propietario de sus tablas y el usuario de conexión de Python.
 
+<img width="931" height="830" alt="image" src="https://github.com/user-attachments/assets/040f5c70-7fdc-492e-864a-47fca2511821" />
+
+
 ### Paso 1.4. Habilitar el acceso web de ECORED
 
 Sin cerrar la sesión de ADMIN, abre **Administration > Database Users** en Database Actions. Localiza ECORED, edita el usuario, activa **Web Access** y guarda. Verifica que aparezca **REST Enabled** y copia la URL de acceso que aparece en la tarjeta del usuario.
 
-> 🎥 **Video de apoyo:** Creación Usuario Ecored y activar acceso web.
->
-> [Ver video del procedimiento (5 minutos)](https://www.loom.com/share/c318aa37f94a4083a7c1ba9152fd332a)
 
 
 ### Paso 1.5. Conectarse como ECORED
@@ -154,9 +155,8 @@ SELECT table_name FROM user_tables
 WHERE table_name IN ('EMPRESAS', 'MATERIALES');
 ```
 
-> 🎥 **Video de apoyo:** Login con usuario ECORED y Creación de tablas.
->
-> [Ver video del procedimiento (5 minutos)](https://www.loom.com/share/4d4c8fd35ecb4fa19491d29dca44240f)
+<img width="1918" height="974" alt="image" src="https://github.com/user-attachments/assets/c830d67d-25ff-48ce-ad44-31150b4d789e" />
+
 
 ## Fase 2. Clonar el código fuente
 
